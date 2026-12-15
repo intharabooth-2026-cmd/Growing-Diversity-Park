@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Noto Sans Thai', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Prompt', 'Noto Sans Thai', system-ui, sans-serif;
+  }
+}
+
+/* Custom subtle scrollbars for side directory */
+.map-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.map-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.map-scroll::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
+.map-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.55);
+}
